@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.2.2.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.5in 11in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { background: transparent }
+		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
+		pre.cjk { font-family: "Noto Sans Mono CJK SC", monospace; font-size: 10pt }
+		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;id&quot; class=&quot;scroll-smooth&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;OmahGenteng Nglayur | Distributor Genteng Trenggalek Premium&lt;/title&gt;
+    &lt;!-- Tailwind CSS --&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terracotta: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;!-- Google Fonts --&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col selection:bg-terracotta-500 selection:text-white&quot;&gt;
+
+    &lt;!-- ANNOUNCEMENT BAR --&gt;
+    &lt;div class=&quot;bg-terracotta-900 text-terracotta-100 text-xs py-2 px-4 text-center font-medium flex items-center justify-center gap-2&quot;&gt;
+        &lt;span class=&quot;inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse&quot;&gt;&lt;/span&gt;
+        &lt;span&gt;Pusat Pengrajin &amp; Distributor Asli Nglayur Trenggalek - Siap Kirim Seluruh Indonesia&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;!-- NAVBAR --&gt;
+    &lt;header class=&quot;bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40 transition-all shadow-sm&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4&quot;&gt;
+            &lt;!-- Brand Logo --&gt;
+            &lt;a href=&quot;#&quot; class=&quot;flex items-center gap-3 group&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 bg-gradient-to-br from-terracotta-600 to-terracotta-800 rounded-xl flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform&quot;&gt;
+                    &lt;svg class=&quot;w-6 h-6&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold tracking-tight text-slate-900 block leading-none&quot;&gt;OmahGenteng&lt;/span&gt;
+                    &lt;span class=&quot;text-xs font-bold text-terracotta-600 tracking-wider&quot;&gt;NGLAYUR TRENGGALEK&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/a&gt;
+
+            &lt;!-- Menu Links --&gt;
+            &lt;nav class=&quot;hidden md:flex items-center gap-8 font-medium text-sm text-slate-600&quot;&gt;
+                &lt;a href=&quot;#katalog&quot; class=&quot;hover:text-terracotta-600 transition-colors&quot;&gt;Katalog Produk&lt;/a&gt;
+                &lt;a href=&quot;#kalkulator&quot; class=&quot;hover:text-terracotta-600 transition-colors&quot;&gt;Kalkulator Atap&lt;/a&gt;
+                &lt;a href=&quot;#keunggulan&quot; class=&quot;hover:text-terracotta-600 transition-colors&quot;&gt;Keunggulan&lt;/a&gt;
+                &lt;a href=&quot;#kontak&quot; class=&quot;hover:text-terracotta-600 transition-colors&quot;&gt;Kontak &amp; Lokasi&lt;/a&gt;
+            &lt;/nav&gt;
+
+            &lt;!-- Actions (Keranjang &amp; Login Admin) --&gt;
+            &lt;div class=&quot;flex items-center gap-3&quot;&gt;
+                &lt;button onclick=&quot;toggleCartModal()&quot; class=&quot;relative px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-terracotta-50 text-slate-700 hover:text-terracotta-600 transition-colors flex items-center gap-2 font-bold text-xs&quot; title=&quot;Keranjang Belanja&quot;&gt;
+                    &lt;svg class=&quot;w-5 h-5&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z&quot; /&gt;
+                    &lt;/svg&gt;
+                    &lt;span id=&quot;cartCountBadge&quot; class=&quot;bg-terracotta-600 text-white text-[10px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow-sm&quot;&gt;0&lt;/span&gt;
+                &lt;/button&gt;
+
+                &lt;!-- Tombol Menu Login Admin --&gt;
+                &lt;button type=&quot;button&quot; onclick=&quot;openAdminModal()&quot; class=&quot;px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold tracking-wide transition shadow-sm flex items-center gap-2&quot;&gt;
+                    &lt;svg class=&quot;w-4 h-4 text-slate-400&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z&quot; /&gt;
+                    &lt;/svg&gt;
+                    &lt;span id=&quot;adminBtnText&quot;&gt;Login Admin&lt;/span&gt;
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- HERO SECTION --&gt;
+    &lt;section class=&quot;relative bg-gradient-to-b from-slate-900 via-slate-800 to-terracotta-950 text-white py-20 lg:py-28 overflow-hidden&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10&quot;&gt;
+            &lt;div class=&quot;grid grid-cols-1 lg:grid-cols-2 gap-12 items-center&quot;&gt;
+                &lt;div class=&quot;space-y-6 text-center lg:text-left&quot;&gt;
+                    &lt;div class=&quot;inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-terracotta-500/20 border border-terracotta-500/30 text-terracotta-300 text-xs font-bold uppercase tracking-wider&quot;&gt;
+                        Kualitas Pembakaran Sempurna &amp; Presisi
+                    &lt;/div&gt;
+                    &lt;h1 class=&quot;text-3xl sm:text-5xl font-black tracking-tight leading-tight&quot;&gt;
+                        Genteng Nglayur Asli &lt;span class=&quot;text-transparent bg-clip-text bg-gradient-to-r from-terracotta-400 to-amber-300&quot;&gt;Kuat, Kokoh &amp; Anti Bocor&lt;/span&gt;
+                    &lt;/h1&gt;
+                    &lt;p class=&quot;text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0&quot;&gt;
+                        Langsung dari pusat kerajinan genteng tanah liat terkemuka Nglayur, Trenggalek. Dibuat dengan presisi tinggi dan tahan cuaca ekstrem.
+                    &lt;/p&gt;
+                    &lt;div class=&quot;flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2&quot;&gt;
+                        &lt;a href=&quot;#kalkulator&quot; class=&quot;px-6 py-3.5 bg-terracotta-600 hover:bg-terracotta-500 text-white rounded-xl font-bold text-sm transition shadow-lg shadow-terracotta-600/30&quot;&gt;
+                            Hitung Kebutuhan Atap
+                        &lt;/a&gt;
+                        &lt;a href=&quot;#katalog&quot; class=&quot;px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-xl font-bold text-sm transition&quot;&gt;
+                            Lihat Katalog Genteng
+                        &lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;relative max-w-md mx-auto lg:max-w-none w-full&quot;&gt;
+                    &lt;div class=&quot;bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-3xl p-6 backdrop-blur-md shadow-2xl space-y-6&quot;&gt;
+                        &lt;div class=&quot;flex items-center justify-between border-b border-white/10 pb-4&quot;&gt;
+                            &lt;div&gt;
+                                &lt;span class=&quot;text-xs text-slate-400 font-semibold uppercase&quot;&gt;Paling Populer&lt;/span&gt;
+                                &lt;h3 class=&quot;text-lg font-bold text-white&quot;&gt;Genteng Mantili Nglayur&lt;/h3&gt;
+                            &lt;/div&gt;
+                            &lt;span class=&quot;bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-bold px-3 py-1 rounded-full&quot;&gt;20 pcs / m²&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;aspect-video bg-slate-800 rounded-2xl flex items-center justify-center p-4&quot;&gt;
+                            &lt;svg class=&quot;w-20 h-20 text-terracotta-500&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot;&gt;
+                                &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10&quot; /&gt;
+                            &lt;/svg&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- KALKULATOR ATAP --&gt;
+    &lt;section id=&quot;kalkulator&quot; class=&quot;py-16 bg-white border-b border-slate-200&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+            &lt;div class=&quot;text-center max-w-2xl mx-auto mb-12 space-y-3&quot;&gt;
+                &lt;span class=&quot;text-xs font-extrabold text-terracotta-600 uppercase tracking-widest bg-terracotta-50 px-3 py-1 rounded-full border border-terracotta-100&quot;&gt;Simulasi Cerdas&lt;/span&gt;
+                &lt;h2 class=&quot;text-3xl font-extrabold text-slate-900 tracking-tight&quot;&gt;Kalkulator Estimasi Kebutuhan Atap&lt;/h2&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm&quot;&gt;
+                &lt;div class=&quot;grid grid-cols-1 lg:grid-cols-12 gap-8 items-start&quot;&gt;
+                    
+                    &lt;div class=&quot;lg:col-span-7 space-y-5&quot;&gt;
+                        &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+                            &lt;div&gt;
+                                &lt;label class=&quot;block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2&quot;&gt;Luas Bangunan/Alas (m²)&lt;/label&gt;
+                                &lt;input type=&quot;number&quot; id=&quot;calcArea&quot; value=&quot;100&quot; min=&quot;1&quot; step=&quot;1&quot; oninput=&quot;calculateRoof()&quot; onchange=&quot;calculateRoof()&quot; class=&quot;w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 outline-none&quot;&gt;
+                            &lt;/div&gt;
+                            &lt;div&gt;
+                                &lt;label class=&quot;block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2&quot;&gt;Sudut Kemiringan (°)&lt;/label&gt;
+                                &lt;select id=&quot;calcSlope&quot; onchange=&quot;calculateRoof()&quot; class=&quot;w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 outline-none&quot;&gt;
+                                    &lt;option value=&quot;30&quot;&gt;30° (Standar Rumah Tinggal)&lt;/option&gt;
+                                    &lt;option value=&quot;35&quot; selected&gt;35° (Kemiringan Ideal)&lt;/option&gt;
+                                    &lt;option value=&quot;40&quot;&gt;40° (Atap Curam)&lt;/option&gt;
+                                    &lt;option value=&quot;45&quot;&gt;45° (Atap Limasan Tinggi)&lt;/option&gt;
+                                &lt;/select&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+                            &lt;label class=&quot;block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2&quot;&gt;Pilih Jenis Genteng&lt;/label&gt;
+                            &lt;select id=&quot;calcTileType&quot; onchange=&quot;calculateRoof()&quot; class=&quot;w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 outline-none&quot;&gt;
+                            &lt;/select&gt;
+                        &lt;/div&gt;
+
+                        &lt;div&gt;
+                            &lt;div class=&quot;flex justify-between items-center mb-2&quot;&gt;
+                                &lt;label class=&quot;text-xs font-bold text-slate-700 uppercase tracking-wider&quot;&gt;Cadangan Pemotongan &amp; Nok (%)&lt;/label&gt;
+                                &lt;span id=&quot;calcWastageVal&quot; class=&quot;text-xs font-bold text-terracotta-600&quot;&gt;5%&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;input type=&quot;range&quot; id=&quot;calcWastage&quot; min=&quot;0&quot; max=&quot;20&quot; value=&quot;5&quot; oninput=&quot;document.getElementById('calcWastageVal').innerText = this.value + '%'; calculateRoof();&quot; class=&quot;w-full accent-terracotta-600&quot;&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+
+                    &lt;div class=&quot;lg:col-span-5 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-6 shadow-xl space-y-6 flex flex-col justify-between&quot;&gt;
+                        &lt;div class=&quot;space-y-4&quot;&gt;
+                            &lt;h3 class=&quot;text-sm font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700 pb-2&quot;&gt;Hasil Perhitungan&lt;/h3&gt;
+                            &lt;div&gt;
+                                &lt;span class=&quot;text-xs text-slate-400 block&quot;&gt;Estimasi Luas Efektif Atap&lt;/span&gt;
+                                &lt;span id=&quot;resEffectiveArea&quot; class=&quot;text-xl font-bold text-white&quot;&gt;0 m²&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;div&gt;
+                                &lt;span class=&quot;text-xs text-slate-400 block&quot;&gt;Total Genteng Dibutuhkan&lt;/span&gt;
+                                &lt;div class=&quot;flex items-baseline gap-2&quot;&gt;
+                                    &lt;span id=&quot;resTotalPcs&quot; class=&quot;text-3xl font-extrabold text-terracotta-400&quot;&gt;0&lt;/span&gt;
+                                    &lt;span class=&quot;text-sm text-slate-300 font-semibold&quot;&gt;pcs / keping&lt;/span&gt;
+                                &lt;/div&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;pt-2 border-t border-slate-700&quot;&gt;
+                                &lt;span class=&quot;text-xs text-slate-400 block&quot;&gt;Perkiraan Biaya Genteng&lt;/span&gt;
+                                &lt;span id=&quot;resTotalPrice&quot; class=&quot;text-2xl font-black text-amber-300&quot;&gt;Rp 0&lt;/span&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;space-y-3 pt-3 border-t border-slate-700&quot;&gt;
+                            &lt;div class=&quot;bg-amber-400/10 border border-amber-400/20 text-amber-200 p-3 rounded-xl text-xs&quot;&gt;
+                                &lt;p class=&quot;font-bold text-amber-300&quot;&gt;Catatan Pengiriman:&lt;/p&gt;
+                                &lt;p class=&quot;mt-0.5 font-medium&quot;&gt;Harga yang tertera belum termasuk biaya pengiriman.&lt;/p&gt;
+                            &lt;/div&gt;
+
+                            &lt;button type=&quot;button&quot; onclick=&quot;addCalculatedToCart()&quot; class=&quot;w-full py-3 bg-terracotta-600 hover:bg-terracotta-500 text-white rounded-xl font-bold text-xs uppercase tracking-wider transition shadow-lg&quot;&gt;
+                                Tambahkan Hasil Ke Keranjang
+                            &lt;/button&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- KATALOG PRODUK --&gt;
+    &lt;section id=&quot;katalog&quot; class=&quot;py-16 bg-slate-50&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+            &lt;div class=&quot;flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4&quot;&gt;
+                &lt;div&gt;
+                    &lt;span class=&quot;text-xs font-extrabold text-terracotta-600 uppercase tracking-widest bg-terracotta-100 px-3 py-1 rounded-full&quot;&gt;Katalog Lengkap&lt;/span&gt;
+                    &lt;h2 class=&quot;text-3xl font-extrabold text-slate-900 tracking-tight mt-2&quot;&gt;Pilihan Genteng Nglayur &amp; Keramik&lt;/h2&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;relative w-full md:w-72&quot;&gt;
+                    &lt;input type=&quot;text&quot; id=&quot;searchInput&quot; onkeyup=&quot;filterProducts()&quot; placeholder=&quot;Cari jenis genteng...&quot; class=&quot;w-full bg-white border border-slate-300 rounded-xl pl-10 pr-4 py-2.5 text-xs font-semibold outline-none&quot;&gt;
+                    &lt;svg class=&quot;w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+
+            &lt;div id=&quot;productGrid&quot; class=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6&quot;&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- KEUNGGULAN --&gt;
+    &lt;section id=&quot;keunggulan&quot; class=&quot;py-16 bg-white border-y border-slate-200&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+            &lt;div class=&quot;text-center max-w-2xl mx-auto mb-12 space-y-2&quot;&gt;
+                &lt;span class=&quot;text-xs font-extrabold text-terracotta-600 uppercase tracking-widest&quot;&gt;Kualitas Terjamin&lt;/span&gt;
+                &lt;h2 class=&quot;text-3xl font-extrabold text-slate-900&quot;&gt;Mengapa Memilih Genteng Nglayur?&lt;/h2&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-8 text-xs text-slate-600&quot;&gt;
+                &lt;div class=&quot;bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-2&quot;&gt;
+                    &lt;h3 class=&quot;font-bold text-slate-900 text-sm&quot;&gt;Tanah Liat Khas Nglayur&lt;/h3&gt;
+                    &lt;p&gt;Bahan tanah liat pilihan khas kawasan Nglayur Trenggalek yang padat dan kedap air.&lt;/p&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-2&quot;&gt;
+                    &lt;h3 class=&quot;font-bold text-slate-900 text-sm&quot;&gt;Pembakaran Oven Tinggi&lt;/h3&gt;
+                    &lt;p&gt;Diproses dengan suhu pembakaran optimal sehingga genteng matang sempurna dan nyaring.&lt;/p&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-2&quot;&gt;
+                    &lt;h3 class=&quot;font-bold text-slate-900 text-sm&quot;&gt;Pengiriman Langsung Pabrik&lt;/h3&gt;
+                    &lt;p&gt;Dilayani langsung dari showroom &amp; armada pabrik Trenggalek dengan harga efisien.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- FOOTER --&gt;
+    &lt;footer id=&quot;kontak&quot; class=&quot;bg-slate-900 text-slate-400 py-12 border-t border-slate-800 text-xs&quot;&gt;
+        &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+            &lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 pb-8 border-b border-slate-800&quot;&gt;
+                &lt;div class=&quot;space-y-3&quot;&gt;
+                    &lt;span class=&quot;text-white font-bold text-base block&quot;&gt;OmahGenteng Nglayur&lt;/span&gt;
+                    &lt;p&gt;Penyedia resmi berbagai tipe genteng berkualitas tinggi langsung dari Nglayur, Trenggalek.&lt;/p&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;space-y-3&quot;&gt;
+                    &lt;h4 class=&quot;text-white font-bold text-sm uppercase tracking-wider&quot;&gt;Gudang &amp; Showroom&lt;/h4&gt;
+                    &lt;span id=&quot;footerAddressText&quot; class=&quot;text-slate-300 block leading-relaxed&quot;&gt;
+                        Jl. Raya Gandusari - Kampak RT. 35 RW. 17 Nglayur Sukorejo - Gandusari - Trenggalek - Jawa Timur
+                    &lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;space-y-3&quot;&gt;
+                    &lt;h4 class=&quot;text-white font-bold text-sm uppercase tracking-wider&quot;&gt;Layanan Konsultasi&lt;/h4&gt;
+                    &lt;p&gt;WhatsApp: &lt;span id=&quot;footerWaText&quot; class=&quot;text-emerald-400 font-bold&quot;&gt;+62 812-3456-7890&lt;/span&gt;&lt;/p&gt;
+                    &lt;p&gt;Email: &lt;span id=&quot;footerEmailText&quot; class=&quot;text-slate-300 font-semibold&quot;&gt;info@omahgenteng.com&lt;/span&gt;&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+
+            &lt;p class=&quot;text-center sm:text-left&quot;&gt;&amp;copy; 2026 OmahGenteng Nglayur Trenggalek. Hak Cipta Dilindungi.&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/footer&gt;
+
+    &lt;!-- MODAL KERANJANG --&gt;
+    &lt;div id=&quot;cartModal&quot; class=&quot;fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden z-50 flex justify-end&quot;&gt;
+        &lt;div class=&quot;bg-white w-full max-w-md h-full shadow-2xl flex flex-col justify-between&quot;&gt;
+            &lt;div class=&quot;p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50&quot;&gt;
+                &lt;h3 class=&quot;font-bold text-slate-800 text-base&quot;&gt;Keranjang Belanja&lt;/h3&gt;
+                &lt;button type=&quot;button&quot; onclick=&quot;toggleCartModal()&quot; class=&quot;p-1 text-slate-500 font-bold&quot;&gt;✕&lt;/button&gt;
+            &lt;/div&gt;
+
+            &lt;div id=&quot;cartItemsList&quot; class=&quot;p-5 flex-grow overflow-y-auto space-y-4 divide-y divide-slate-100&quot;&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;p-5 border-t border-slate-200 bg-slate-50 space-y-4 text-xs&quot;&gt;
+                &lt;div class=&quot;flex justify-between text-slate-500&quot;&gt;
+                    &lt;span&gt;Total Keping:&lt;/span&gt;
+                    &lt;span id=&quot;cartTotalPcsCount&quot; class=&quot;font-bold text-slate-800&quot;&gt;0 pcs&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;flex justify-between text-sm font-bold text-slate-900&quot;&gt;
+                    &lt;span&gt;Subtotal:&lt;/span&gt;
+                    &lt;span id=&quot;cartTotalPrice&quot; class=&quot;text-terracotta-600&quot;&gt;Rp 0&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;p class=&quot;text-[10px] text-amber-700 bg-amber-50 p-2 rounded-lg border border-amber-200&quot;&gt;
+                    * Belum termasuk ongkos kirim armada.
+                &lt;/p&gt;
+                &lt;button type=&quot;button&quot; onclick=&quot;checkoutToWhatsApp()&quot; class=&quot;w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-xs uppercase tracking-wider transition&quot;&gt;
+                    Pesan via WhatsApp
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- MODAL LOGIN ADMIN --&gt;
+    &lt;div id=&quot;adminModal&quot; class=&quot;fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden z-50 flex items-center justify-center p-4&quot;&gt;
+        &lt;div class=&quot;bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl relative&quot;&gt;
+            &lt;button type=&quot;button&quot; onclick=&quot;closeAdminModal()&quot; class=&quot;absolute top-4 right-4 text-slate-400 font-bold&quot;&gt;✕&lt;/button&gt;
+
+            &lt;div class=&quot;text-center mb-6&quot;&gt;
+                &lt;h3 class=&quot;text-lg font-extrabold text-slate-900&quot;&gt;Login Administrator&lt;/h3&gt;
+                &lt;p class=&quot;text-xs text-slate-500 mt-1&quot;&gt;Akses khusus pengelolaan foto genteng, nama, harga &amp; kontak toko.&lt;/p&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;space-y-4&quot;&gt;
+                &lt;div&gt;
+                    &lt;label class=&quot;block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1&quot;&gt;Username Admin&lt;/label&gt;
+                    &lt;input type=&quot;text&quot; id=&quot;adminUser&quot; placeholder=&quot;Masukkan username&quot; value=&quot;admin&quot; class=&quot;w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold outline-none&quot;&gt;
+                &lt;/div&gt;
+
+                &lt;div&gt;
+                    &lt;label class=&quot;block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1&quot;&gt;Password Admin&lt;/label&gt;
+                    &lt;input type=&quot;text&quot; id=&quot;adminPass&quot; placeholder=&quot;Masukkan password&quot; value=&quot;admin123&quot; class=&quot;w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold outline-none&quot;&gt;
+                &lt;/div&gt;
+
+                &lt;button type=&quot;button&quot; onclick=&quot;handleAdminLoginDirect()&quot; class=&quot;w-full py-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-bold text-xs uppercase tracking-wider transition shadow-md&quot;&gt;
+                    Masuk Ke Panel Admin
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- MODAL PANEL PROFIL, FOTO, NAMA GENTENG &amp; HARGA ADMIN --&gt;
+    &lt;div id=&quot;settingsModal&quot; class=&quot;fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden z-50 flex items-center justify-center p-4&quot;&gt;
+        &lt;div class=&quot;bg-white rounded-2xl max-w-3xl w-full p-6 shadow-2xl relative max-h-[90vh] flex flex-col&quot;&gt;
+            &lt;div class=&quot;flex items-center justify-between border-b border-slate-200 pb-4 mb-4&quot;&gt;
+                &lt;div&gt;
+                    &lt;h3 class=&quot;text-lg font-extrabold text-slate-900&quot;&gt;Profil &amp; Pengaturan Toko Genteng&lt;/h3&gt;
+                    &lt;p class=&quot;text-xs text-slate-500&quot;&gt;Ubah foto produk genteng, nama, harga satuan, kontak WhatsApp, dan email secara langsung.&lt;/p&gt;
+                &lt;/div&gt;
+                &lt;button type=&quot;button&quot; onclick=&quot;closeSettingsModal()&quot; class=&quot;text-slate-400 font-bold&quot;&gt;✕&lt;/button&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;overflow-y-auto pr-1 space-y-6 flex-grow&quot;&gt;
+                &lt;div class=&quot;bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3&quot;&gt;
+                    &lt;h4 class=&quot;text-xs font-extrabold uppercase text-terracotta-700&quot;&gt;Pengaturan Kontak Toko&lt;/h4&gt;
+                    &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+                        &lt;div&gt;
+                            &lt;label class=&quot;block text-xs font-bold text-slate-700 mb-1&quot;&gt;Nomor WhatsApp (628...)&lt;/label&gt;
+                            &lt;input type=&quot;text&quot; id=&quot;setWaNumber&quot; class=&quot;w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-semibold outline-none&quot;&gt;
+                        &lt;/div&gt;
+                        &lt;div&gt;
+                            &lt;label class=&quot;block text-xs font-bold text-slate-700 mb-1&quot;&gt;Email Toko&lt;/label&gt;
+                            &lt;input type=&quot;email&quot; id=&quot;setEmail&quot; class=&quot;w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-semibold outline-none&quot;&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;space-y-3&quot;&gt;
+                    &lt;h4 class=&quot;text-xs font-extrabold uppercase text-terracotta-700&quot;&gt;Kelola Produk (Foto, Nama &amp; Harga)&lt;/h4&gt;
+                    &lt;div id=&quot;priceSettingsGrid&quot; class=&quot;grid grid-cols-1 gap-4 text-xs&quot;&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;pt-4 border-t border-slate-200 flex items-center justify-between gap-3&quot;&gt;
+                    &lt;button type=&quot;button&quot; onclick=&quot;handleAdminLogout()&quot; class=&quot;px-4 py-2.5 bg-red-50 text-red-700 font-bold rounded-xl text-xs border border-red-200&quot;&gt;
+                        Logout Admin
+                    &lt;/button&gt;
+                    &lt;button type=&quot;button&quot; onclick=&quot;saveAdminSettingsDirect()&quot; class=&quot;px-6 py-2.5 bg-terracotta-600 hover:bg-terracotta-500 text-white font-bold rounded-xl text-xs uppercase tracking-wider transition&quot;&gt;
+                        Simpan Perubahan
+                    &lt;/button&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- TOAST NOTIFIKASI --&gt;
+    &lt;div id=&quot;toast&quot; class=&quot;fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-xs font-semibold pointer-events-none&quot;&gt;
+        &lt;span id=&quot;toastIcon&quot; class=&quot;w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold&quot;&gt;✓&lt;/span&gt;
+        &lt;span id=&quot;toastMsg&quot;&gt;Notifikasi&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;!-- JAVASCRIPT APP LOGIC --&gt;
+    &lt;script&gt;
+        // DATA MASTER 14 GENTENG
+        const initialProducts = [
+            { id: 1, name: 'Genteng Mantili Jumbo', pcsPerM2: 20, price: 3200, image: '', desc: 'Ukuran jumbo presisi, hemat reng dan cepat terpasang.' },
+            { id: 2, name: 'Genteng Prentol/Kodok', pcsPerM2: 24, price: 2200, image: '', desc: 'Model tradisional klasik paling banyak diminati masyarakat.' },
+            { id: 3, name: 'Genteng Gelombang', pcsPerM2: 16, price: 3500, image: '', desc: 'Desain lekuk gelombang modern pengalir air hujan maksimal.' },
+            { id: 4, name: 'Genteng Pres Pegon', pcsPerM2: 25, price: 2100, image: '', desc: 'Genteng pres tanah liat rapat dan ekonomis.' },
+            { id: 5, name: 'Genteng Baseke Jumbo', pcsPerM2: 14, price: 4000, image: '', desc: 'Profil kokoh berukuran ekstra besar anti tampias.' },
+            { id: 6, name: 'Genteng Baseke Kecil', pcsPerM2: 16, price: 3200, image: '', desc: 'Ukuran sedang yang rapi dan serasi untuk rumah minimalis.' },
+            { id: 7, name: 'Genteng Morando', pcsPerM2: 13, price: 4500, image: '', desc: 'Profil lekuk dalam elegan khas gaya bangunan Eropa/Mediterania.' },
+            { id: 8, name: 'Genteng Garuda', pcsPerM2: 18, price: 3800, image: '', desc: 'Desain sayap ganda unik dengan daya alir air sangat cepat.' },
+            { id: 9, name: 'Genteng Sirap', pcsPerM2: 50, price: 2500, image: '', desc: 'Model kepingan pipih untuk nuansa klasik/vintage khas Nusantara.' },
+            { id: 10, name: 'Genteng Flat', pcsPerM2: 20, price: 5500, image: '', desc: 'Desain rata minimalis modern yang sangat diminati saat ini.' },
+            { id: 11, name: 'Genteng Flat Gemini', pcsPerM2: 20, price: 6000, image: '', desc: 'Inovasi genteng flat dengan alur sambungan ganda ekstra rapat.' },
+            { id: 12, name: 'Genteng Karang Pilang Good Year', pcsPerM2: 20, price: 7500, image: '', desc: 'Genteng pres mutu tinggi daya tahan beban maksimal.' },
+            { id: 13, name: 'Genteng Keramik KIA', pcsPerM2: 14.5, price: 11500, image: '', desc: 'Genteng berbahan keramik pabrikan berkilau anti pudar.' },
+            { id: 14, name: 'Genteng Keramik Glasur', pcsPerM2: 20, price: 8500, image: '', desc: 'Finishing lapisan glasur kilap pelindung jamur dan lumut.' }
+        ];
+
+        let products = initialProducts;
+        let tempImageStore = {};
+        let cart = [];
+        let appSettings = {
+            waNumber: '6281234567890',
+            email: 'info@omahgenteng.com',
+            address: 'Jl. Raya Gandusari - Kampak RT. 35 RW. 17 Nglayur Sukorejo - Gandusari - Trenggalek - Jawa Timur'
+        };
+        let isAdminLoggedIn = false;
+
+        // LOCALSTORAGE SINKRONISASI
+        try {
+            const savedSettings = localStorage.getItem('og_settings');
+            if (savedSettings) {
+                const parsed = JSON.parse(savedSettings);
+                if (parsed &amp;&amp; parsed.waNumber) appSettings = parsed;
+            }
+
+            const savedProducts = localStorage.getItem('og_products');
+            if (savedProducts) {
+                const parsed = JSON.parse(savedProducts);
+                if (Array.isArray(parsed) &amp;&amp; parsed.length === initialProducts.length) {
+                    products = parsed.map((p, idx) =&gt; ({
+                        ...initialProducts[idx],
+                        name: p.name || initialProducts[idx].name,
+                        price: parseInt(p.price) || initialProducts[idx].price,
+                        image: p.image || ''
+                    }));
+                }
+            }
+
+            const savedCart = localStorage.getItem('og_cart');
+            if (savedCart) {
+                const parsedCart = JSON.parse(savedCart);
+                if (Array.isArray(parsedCart)) cart = parsedCart;
+            }
+        } catch(e) {
+            products = initialProducts;
+            cart = [];
+        }
+
+        window.addEventListener('DOMContentLoaded', () =&gt; {
+            renderCatalog();
+            populateCalculatorOptions();
+            calculateRoof();
+            updateCartUI();
+            updateSettingsUI();
+        });
+
+        // RENDER KATALOG
+        function renderCatalog(filterQuery = '') {
+            const grid = document.getElementById('productGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            const filtered = products.filter(p =&gt; p.name.toLowerCase().includes(filterQuery.toLowerCase()));
+
+            filtered.forEach(product =&gt; {
+                const card = document.createElement('div');
+                card.className = &quot;bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between&quot;;
+                
+                const imageContent = product.image 
+                    ? `&lt;img src=&quot;${product.image}&quot; alt=&quot;${product.name}&quot; class=&quot;w-full h-full object-cover rounded-xl&quot;&gt;`
+                    : `&lt;svg class=&quot;w-16 h-16 mx-auto text-terracotta-700&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10&quot; /&gt;
+                       &lt;/svg&gt;`;
+
+                card.innerHTML = `
+                    &lt;div&gt;
+                        &lt;div class=&quot;aspect-[4/3] bg-slate-100 p-4 flex flex-col justify-between relative overflow-hidden&quot;&gt;
+                            &lt;div class=&quot;flex justify-end items-start z-10&quot;&gt;
+                                &lt;span class=&quot;bg-terracotta-600 text-white font-extrabold text-[10px] px-2.5 py-1 rounded-full shadow-sm&quot;&gt;${product.pcsPerM2} pcs / m²&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;absolute inset-0 flex items-center justify-center p-2&quot;&gt;
+                                ${imageContent}
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;p-5 space-y-1&quot;&gt;
+                            &lt;h3 class=&quot;font-extrabold text-slate-900 text-base&quot;&gt;${product.name}&lt;/h3&gt;
+                            &lt;p class=&quot;text-slate-500 text-xs leading-relaxed&quot;&gt;${product.desc}&lt;/p&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-5 pt-0 mt-2 space-y-3&quot;&gt;
+                        &lt;div class=&quot;flex items-baseline justify-between border-t border-slate-100 pt-3&quot;&gt;
+                            &lt;span class=&quot;text-[11px] text-slate-400&quot;&gt;Harga / Pcs&lt;/span&gt;
+                            &lt;span class=&quot;text-lg font-black text-terracotta-700&quot;&gt;Rp ${formatRupiah(product.price)}&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;button type=&quot;button&quot; onclick=&quot;addToCart(${product.id})&quot; class=&quot;w-full py-2.5 bg-slate-900 hover:bg-terracotta-600 text-white rounded-xl font-bold text-xs transition&quot;&gt;
+                            Tambah Ke Keranjang
+                        &lt;/button&gt;
+                    &lt;/div&gt;
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterProducts() {
+            renderCatalog(document.getElementById('searchInput').value);
+        }
+
+        // KALKULATOR
+        function populateCalculatorOptions() {
+            const select = document.getElementById('calcTileType');
+            if (!select) return;
+            select.innerHTML = '';
+            products.forEach(p =&gt; {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.innerText = `${p.name} (${p.pcsPerM2} pcs/m²) - Rp ${formatRupiah(p.price)}`;
+                select.appendChild(opt);
+            });
+        }
+
+        function calculateRoof() {
+            const area = Math.max(0, parseFloat(document.getElementById('calcArea').value) || 0);
+            const slope = Math.max(1, Math.min(89, parseFloat(document.getElementById('calcSlope').value) || 35));
+            const tileId = parseInt(document.getElementById('calcTileType').value) || products[0].id;
+            const wastage = Math.max(0, parseFloat(document.getElementById('calcWastage').value) || 0);
+
+            const tile = products.find(p =&gt; p.id === tileId) || products[0];
+            const rad = (slope * Math.PI) / 180;
+            const cosVal = Math.cos(rad);
+            const effectiveArea = cosVal &gt; 0 ? (area / cosVal) : area;
+
+            const totalPcs = Math.ceil((effectiveArea * parseFloat(tile.pcsPerM2)) * (1 + (wastage / 100)));
+            const totalPrice = totalPcs * tile.price;
+
+            document.getElementById('resEffectiveArea').innerText = `${effectiveArea.toFixed(1)} m²`;
+            document.getElementById('resTotalPcs').innerText = formatRupiah(totalPcs);
+            document.getElementById('resTotalPrice').innerText = `Rp ${formatRupiah(totalPrice)}`;
+        }
+
+        function addCalculatedToCart() {
+            const tileId = parseInt(document.getElementById('calcTileType').value) || products[0].id;
+            const area = Math.max(0, parseFloat(document.getElementById('calcArea').value) || 0);
+            const slope = Math.max(1, Math.min(89, parseFloat(document.getElementById('calcSlope').value) || 35));
+            const wastage = Math.max(0, parseFloat(document.getElementById('calcWastage').value) || 0);
+
+            if (area &lt;= 0) {
+                showToast('Luas bangunan harus lebih dari 0!', 'error');
+                return;
+            }
+
+            const tile = products.find(p =&gt; p.id === tileId) || products[0];
+            const rad = (slope * Math.PI) / 180;
+            const effectiveArea = area / Math.cos(rad);
+            const totalPcs = Math.ceil((effectiveArea * parseFloat(tile.pcsPerM2)) * (1 + (wastage / 100)));
+
+            addToCart(tileId, totalPcs);
+            toggleCartModal();
+        }
+
+        // KERANJANG
+        function addToCart(productId, qty = null) {
+            const product = products.find(p =&gt; p.id === productId);
+            if (!product) return;
+
+            const addQty = (qty !== null &amp;&amp; !isNaN(qty) &amp;&amp; qty &gt; 0) ? Math.round(qty) : Math.ceil(parseFloat(product.pcsPerM2) * 10);
+            const existing = cart.find(i =&gt; i.productId === productId);
+
+            if (existing) {
+                existing.qty += addQty;
+            } else {
+                cart.push({ productId, qty: addQty });
+            }
+
+            localStorage.setItem('og_cart', JSON.stringify(cart));
+            updateCartUI();
+            showToast(`Ditambahkan: ${product.name} (${formatRupiah(addQty)} pcs)`);
+        }
+
+        function updateCartQty(productId, delta) {
+            const item = cart.find(i =&gt; i.productId === productId);
+            if (item) {
+                item.qty += delta;
+                if (item.qty &lt;= 0) cart = cart.filter(i =&gt; i.productId !== productId);
+                localStorage.setItem('og_cart', JSON.stringify(cart));
+                updateCartUI();
+            }
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(i =&gt; i.productId !== productId);
+            localStorage.setItem('og_cart', JSON.stringify(cart));
+            updateCartUI();
+            showToast('Item berhasil dihapus.');
+        }
+
+        function updateCartUI() {
+            const list = document.getElementById('cartItemsList');
+            let totalPcs = 0;
+            let totalPrice = 0;
+
+            if (!list) return;
+            list.innerHTML = '';
+
+            if (cart.length === 0) {
+                list.innerHTML = `&lt;div class=&quot;text-center text-slate-400 py-12&quot;&gt;Keranjang Belanja Kosong&lt;/div&gt;`;
+            } else {
+                cart.forEach(item =&gt; {
+                    const product = products.find(p =&gt; p.id === item.productId);
+                    if (!product) return;
+
+                    const subtotal = item.qty * product.price;
+                    totalPcs += item.qty;
+                    totalPrice += subtotal;
+
+                    const row = document.createElement('div');
+                    row.className = &quot;py-3 flex items-center justify-between gap-3&quot;;
+                    row.innerHTML = `
+                        &lt;div&gt;
+                            &lt;h4 class=&quot;font-bold text-slate-900 text-xs&quot;&gt;${product.name}&lt;/h4&gt;
+                            &lt;p class=&quot;text-[11px] text-slate-500&quot;&gt;Rp ${formatRupiah(product.price)} / pcs&lt;/p&gt;
+                            &lt;p class=&quot;text-xs font-bold text-terracotta-700&quot;&gt;Rp ${formatRupiah(subtotal)}&lt;/p&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;flex items-center border border-slate-200 rounded-lg&quot;&gt;
+                            &lt;button type=&quot;button&quot; onclick=&quot;updateCartQty(${product.id}, -100)&quot; class=&quot;px-2 py-1 text-xs font-bold&quot;&gt;-&lt;/button&gt;
+                            &lt;span class=&quot;px-2 py-1 text-xs font-bold min-w-[40px] text-center&quot;&gt;${formatRupiah(item.qty)}&lt;/span&gt;
+                            &lt;button type=&quot;button&quot; onclick=&quot;updateCartQty(${product.id}, 100)&quot; class=&quot;px-2 py-1 text-xs font-bold&quot;&gt;+&lt;/button&gt;
+                        &lt;/div&gt;
+                        &lt;button type=&quot;button&quot; onclick=&quot;removeFromCart(${product.id})&quot; class=&quot;text-slate-400 font-bold&quot;&gt;✕&lt;/button&gt;
+                    `;
+                    list.appendChild(row);
+                });
+            }
+
+            document.getElementById('cartCountBadge').innerText = cart.length;
+            document.getElementById('cartTotalPcsCount').innerText = `${formatRupiah(totalPcs)} pcs`;
+            document.getElementById('cartTotalPrice').innerText = `Rp ${formatRupiah(totalPrice)}`;
+        }
+
+        function toggleCartModal() {
+            document.getElementById('cartModal').classList.toggle('hidden');
+        }
+
+        function checkoutToWhatsApp() {
+            if (cart.length === 0) {
+                showToast('Keranjang masih kosong!', 'error');
+                return;
+            }
+
+            let msg = `Halo OmahGenteng Nglayur, saya ingin memesan genteng:\n\n`;
+            let totalPcs = 0;
+            let totalPrice = 0;
+
+            cart.forEach((item, idx) =&gt; {
+                const p = products.find(x =&gt; x.id === item.productId);
+                if (p) {
+                    const subtotal = item.qty * p.price;
+                    totalPcs += item.qty;
+                    totalPrice += subtotal;
+                    msg += `${idx + 1}. *${p.name}* (${formatRupiah(item.qty)} pcs) = Rp ${formatRupiah(subtotal)}\n`;
+                }
+            });
+
+            msg += `\n*Total Keping:* ${formatRupiah(totalPcs)} pcs\n*Total Biaya:* Rp ${formatRupiah(totalPrice)}\n\nMohon informasi ongkos kirim. Terima kasih!`;
+            window.open(`https://wa.me/${appSettings.waNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // LOGIN ADMIN LANGSUNG
+        function openAdminModal() {
+            if (isAdminLoggedIn) {
+                openSettingsModal();
+            } else {
+                document.getElementById('adminModal').classList.remove('hidden');
+            }
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+        }
+
+        function handleAdminLoginDirect() {
+            const u = document.getElementById('adminUser').value.trim();
+            const p = document.getElementById('adminPass').value.trim();
+
+            if (u === 'admin' &amp;&amp; p === 'admin123') {
+                isAdminLoggedIn = true;
+                closeAdminModal();
+                document.getElementById('adminBtnText').innerText = 'Panel Pengaturan';
+                showToast('Login Admin Berhasil!');
+                openSettingsModal();
+            } else {
+                showToast('Username / Password Admin Salah!', 'error');
+            }
+        }
+
+        function handleAdminLogout() {
+            isAdminLoggedIn = false;
+            closeSettingsModal();
+            document.getElementById('adminBtnText').innerText = 'Login Admin';
+            showToast('Anda telah logout.');
+        }
+
+        // UPLOAD GAMBAR DENGAN BASE64
+        function handleImageUpload(productId, event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            if (file.size &gt; 2 * 1024 * 1024) {
+                showToast('Ukuran foto maksimal 2MB!', 'error');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const base64Image = e.target.result;
+                tempImageStore[productId] = base64Image;
+                
+                const previewImg = document.getElementById(`imgPreview_${productId}`);
+                const deleteBtn = document.getElementById(`btnDeleteImg_${productId}`);
+                if (previewImg) {
+                    previewImg.src = base64Image;
+                    previewImg.classList.remove('hidden');
+                }
+                if (deleteBtn) {
+                    deleteBtn.classList.remove('hidden');
+                }
+                showToast('Foto berhasil dimuat, klik simpan.');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // HAPUS GAMBAR
+        function removeImage(productId) {
+            tempImageStore[productId] = '';
+            
+            const product = products.find(p =&gt; p.id === productId);
+            if (product) {
+                product.image = '';
+            }
+
+            const previewImg = document.getElementById(`imgPreview_${productId}`);
+            const deleteBtn = document.getElementById(`btnDeleteImg_${productId}`);
+            const fileInput = document.getElementById(`imageInput_${productId}`);
+
+            if (previewImg) {
+                previewImg.src = '';
+                previewImg.classList.add('hidden');
+            }
+            if (deleteBtn) {
+                deleteBtn.classList.add('hidden');
+            }
+            if (fileInput) {
+                fileInput.value = '';
+            }
+
+            showToast('Foto siap dihapus. Klik simpan untuk menerapkan.');
+        }
+
+        function openSettingsModal() {
+            if (!isAdminLoggedIn) return;
+
+            document.getElementById('setWaNumber').value = appSettings.waNumber;
+            document.getElementById('setEmail').value = appSettings.email;
+
+            const grid = document.getElementById('priceSettingsGrid');
+            grid.innerHTML = '';
+            tempImageStore = {};
+
+            products.forEach(p =&gt; {
+                const div = document.createElement('div');
+                div.className = &quot;bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 shadow-sm&quot;;
+                
+                const hasImg = p.image ? '' : 'hidden';
+
+                div.innerHTML = `
+                    &lt;div class=&quot;flex items-center gap-3&quot;&gt;
+                        &lt;div class=&quot;w-14 h-14 bg-slate-100 rounded-lg overflow-hidden flex items-center justify-center border border-slate-200 shrink-0 relative group&quot;&gt;
+                            &lt;img id=&quot;imgPreview_${p.id}&quot; src=&quot;${p.image || ''}&quot; class=&quot;w-full h-full object-cover ${hasImg}&quot;&gt;
+                            &lt;label for=&quot;imageInput_${p.id}&quot; class=&quot;absolute inset-0 bg-black/40 text-white flex items-center justify-center cursor-pointer opacity-0 group-hover:opacity-100 transition-opacity text-[10px] font-bold&quot;&gt;
+                                Ubah
+                            &lt;/label&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;flex-grow space-y-1&quot;&gt;
+                            &lt;label class=&quot;block text-[10px] font-bold text-slate-400 uppercase&quot;&gt;Upload Foto&lt;/label&gt;
+                            &lt;input type=&quot;file&quot; id=&quot;imageInput_${p.id}&quot; accept=&quot;image/*&quot; onchange=&quot;handleImageUpload(${p.id}, event)&quot; class=&quot;text-[11px] text-slate-500 file:mr-2 file:py-1 file:px-2 file:rounded-md file:border-0 file:text-[10px] file:font-bold file:bg-slate-100 file:text-slate-700 hover:file:bg-slate-200&quot;&gt;
+                            &lt;button type=&quot;button&quot; id=&quot;btnDeleteImg_${p.id}&quot; onclick=&quot;removeImage(${p.id})&quot; class=&quot;text-[10px] text-red-600 hover:text-red-800 font-bold ${hasImg} block&quot;&gt;
+                                ✕ Hapus Foto
+                            &lt;/button&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex-grow&quot;&gt;
+                        &lt;label class=&quot;block text-[10px] font-bold text-slate-400 uppercase mb-1&quot;&gt;Nama Genteng&lt;/label&gt;
+                        &lt;input type=&quot;text&quot; id=&quot;nameInput_${p.id}&quot; value=&quot;${p.name}&quot; required class=&quot;w-full bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs font-bold text-slate-800 outline-none&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;w-full md:w-32 shrink-0&quot;&gt;
+                        &lt;label class=&quot;block text-[10px] font-bold text-slate-400 uppercase mb-1&quot;&gt;Harga (Rp/pcs)&lt;/label&gt;
+                        &lt;div class=&quot;flex items-center gap-1&quot;&gt;
+                            &lt;span class=&quot;text-slate-400 font-semibold text-xs&quot;&gt;Rp&lt;/span&gt;
+                            &lt;input type=&quot;number&quot; id=&quot;priceInput_${p.id}&quot; value=&quot;${p.price}&quot; min=&quot;0&quot; required class=&quot;w-full bg-slate-50 border border-slate-300 rounded-lg px-2 py-1.5 text-xs font-bold text-slate-800 outline-none&quot;&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                `;
+                grid.appendChild(div);
+            });
+
+            document.getElementById('settingsModal').classList.remove('hidden');
+        }
+
+        function closeSettingsModal() {
+            document.getElementById('settingsModal').classList.add('hidden');
+        }
+
+        function saveAdminSettingsDirect() {
+            appSettings.waNumber = document.getElementById('setWaNumber').value.trim();
+            appSettings.email = document.getElementById('setEmail').value.trim();
+            localStorage.setItem('og_settings', JSON.stringify(appSettings));
+
+            products.forEach(p =&gt; {
+                const nameInp = document.getElementById(`nameInput_${p.id}`);
+                const priceInp = document.getElementById(`priceInput_${p.id}`);
+                
+                if (nameInp &amp;&amp; nameInp.value.trim() !== '') {
+                    p.name = nameInp.value.trim();
+                }
+                if (priceInp) {
+                    p.price = parseInt(priceInp.value) || p.price;
+                }
+                if (tempImageStore.hasOwnProperty(p.id)) {
+                    p.image = tempImageStore[p.id];
+                }
+            });
+
+            try {
+                localStorage.setItem('og_products', JSON.stringify(products));
+                showToast('Data produk &amp; foto berhasil disimpan!');
+            } catch (e) {
+                showToast('Gagal menyimpan gambar (Ukuran file terlalu besar)!', 'error');
+            }
+
+            updateSettingsUI();
+            renderCatalog();
+            populateCalculatorOptions();
+            calculateRoof();
+            updateCartUI();
+
+            closeSettingsModal();
+        }
+
+        function updateSettingsUI() {
+            document.getElementById('footerAddressText').innerText = appSettings.address;
+            document.getElementById('footerWaText').innerText = `+${appSettings.waNumber}`;
+            document.getElementById('footerEmailText').innerText = appSettings.email;
+        }
+
+        // UTILITY DOKUMEN
+        function formatRupiah(num) {
+            return new Intl.NumberFormat('id-ID').format(Math.round(Number(num) || 0));
+        }
+
+        function showToast(msg, type = 'success') {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMsg');
+            const toastIcon = document.getElementById('toastIcon');
+
+            if (!toast) return;
+
+            toastMsg.innerText = msg;
+            toastIcon.innerText = type === 'error' ? '✕' : '✓';
+            toastIcon.className = `w-5 h-5 rounded-full ${type === 'error' ? 'bg-red-500' : 'bg-emerald-500'} text-white flex items-center justify-center font-bold text-xs`;
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() =&gt; {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
